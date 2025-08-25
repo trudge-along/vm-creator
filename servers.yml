@@ -1,0 +1,26 @@
+---
+- group: "plz-asrock-server"
+  user: "applikata"
+  key: "/Users/arsenmagomedov/.ssh/id_ed25519"
+  port: 22
+  ip: "192.168.5.5"
+  servers:
+    - name: "vla-asterisk-01"
+      cpu: "2"
+      ram: "1024"
+      ip: "192.168.5.56"
+      disk: "30"
+      pool: "default"
+
+- group: "plz-intel20-server"
+  user: "applikata"
+  key: "/Users/arsenmagomedov/.ssh/id_ed25519"
+  port: 22
+  ip: "192.168.5.6"
+  servers:
+    - name: "vli-standalonedb-01"
+      cpu: "22"
+      ram: "4096"
+      ip: "192.168.5.56"
+      disk: "30"
+      pool: "nvme"
